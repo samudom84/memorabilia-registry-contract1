@@ -1,0 +1,1 @@
+# memorabilia-registry-contract1
